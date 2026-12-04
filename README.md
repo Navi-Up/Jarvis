@@ -26,7 +26,7 @@
 
 <br>
 
-## Results
+## 결과
 
 보드(Orange Pi 5 Plus)에서 2026-11-17에 측정한 값입니다. 측정 조건과 커밋은 [METRICS](docs/METRICS.md)에 남겨 두었습니다.
 
@@ -50,7 +50,7 @@
 
 <br>
 
-## Architecture
+## 구조
 
 서비스마다 프로세스를 따로 띄우고, 로컬 MQTT로만 메시지를 주고받습니다. 메시지 형식은 [interfaces.md](docs/architecture/interfaces.md)에 정리했습니다.
 
@@ -89,7 +89,7 @@ LLM은 문장을 명령으로 바꾸는 역할만 하고, 실행 여부는 규�
 
 <br>
 
-## Tech
+## 핵심 기술
 
 <details open>
 <summary><b>함수 토큰 출력 (마음AI SUDA 방식)</b></summary>
@@ -137,7 +137,7 @@ LLM이 JSON을 직접 생성하는 대신 짧은 함수 토큰을 내고, 보드
 
 <br>
 
-## Troubleshooting
+## 문제 해결
 
 | 문제 | 원인 | 해결 | 결과 |
 |---|---|---|---|
@@ -151,7 +151,7 @@ LLM이 JSON을 직접 생성하는 대신 짧은 함수 토큰을 내고, 보드
 
 <br>
 
-## My Role
+## 맡은 역할
 
 이현종 ([@Navi-Up](https://github.com/Navi-Up)) · 음성 → 명령 파트, 보드 통합 · 커밋 427개 중 349개, 머지된 PR 85개 중 74개
 
@@ -166,7 +166,7 @@ LLM이 JSON을 직접 생성하는 대신 짧은 함수 토큰을 내고, 보드
 
 <br>
 
-## How We Worked
+## 협업 방식
 
 | | |
 |---|---|
@@ -178,21 +178,21 @@ LLM이 JSON을 직접 생성하는 대신 짧은 함수 토큰을 내고, 보드
 
 <br>
 
-## Tech Stack
+## 기술 스택
 
 | 분야 | 사용 |
 |---|---|
-| Hardware | Orange Pi 5 Plus (RK3588, 16GB) |
-| Speech | Silero VAD, SenseVoice (sherpa-onnx), VITS 한국어 TTS |
+| 하드웨어 | Orange Pi 5 Plus (RK3588, 16GB) |
+| 음성 | Silero VAD, SenseVoice (sherpa-onnx), VITS 한국어 TTS |
 | LLM | Qwen3-0.6B, LoRA (PEFT), llama.cpp |
-| Vision | YOLOv8n, RKNN Toolkit Lite2 |
-| Backend | Python, MQTT (Mosquitto) |
-| Simulation | Unity |
-| Tooling | pytest, ruff, pre-commit, GitHub Actions |
+| 비전 | YOLOv8n, RKNN Toolkit Lite2 |
+| 서비스 | Python, MQTT (Mosquitto) |
+| 가상 주방 | Unity |
+| 개발 도구 | pytest, ruff, pre-commit, GitHub Actions |
 
 <br>
 
-## Getting Started
+## 실행 방법
 
 ```bash
 git clone https://github.com/Navi-Up/Jarvis.git && cd Jarvis
@@ -226,7 +226,7 @@ scripts/   셋업, 런처, 규칙 검사
 
 <br>
 
-## Team
+## 팀
 
 N분반 5팀 삼성 · 지도교수 정병덕 · 산업체 멘토 마음AI
 
